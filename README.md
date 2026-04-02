@@ -60,6 +60,10 @@ Here is a list of agents available on the A2A Hub. You can find more details and
 *   [Google A2A GitHub](https://github.com/a2aproject/A2A)
 *   [A2A Hub](https://a2a.build)
 
+## Related Resources
+
+*   [awesome-ai-agent-infra](https://github.com/laplace0x/awesome-ai-agent-infra) — Curated list of infrastructure protocols for AI agents (ERC-8004, x402, A2A, MCP, account abstraction, agent wallets). Covers the infra layer that A2A agents run on.
+
 ## Contributing
 
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a pull request.
