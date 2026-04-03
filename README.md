@@ -55,6 +55,18 @@ Here is a list of agents available on the A2A Hub. You can find more details and
 | [Yingdao Agent](https://a2a.build/agents/687df679b234010b7d331693) | can execute yingdao apps and tasks. | 1.0.3 |
 | [Adot Agent](https://a2a.build/agents/687df674b234010b7d33167e) | Adot can respond to user queries in multiple languages regarding project analysis, tutorials, data analytics, and Web3-related questions based on the search terms used. It can provide concise answers within 200 words to meet user needs. | 1.0.3 |
 
+## Infrastructure & Protocols
+
+Resources for the infrastructure layer that powers A2A agents — identity, payments, security, and tooling.
+
+| Resource | Description |
+| :--- | :--- |
+| [awesome-ai-agent-infra](https://github.com/laplace0x/awesome-ai-agent-infra) | Curated list of infrastructure protocols for AI agents: identity (ERC-8004), payments (x402), tooling (MCP), account abstraction, and more |
+| [ERC-8004](https://github.com/erc-8004/erc-8004-contracts) | On-chain agent identity & reputation standard (ERC-721 based) |
+| [x402](https://www.x402.org) | HTTP 402 micropayment protocol for machine-to-machine payments (Coinbase) |
+| [MCP](https://modelcontextprotocol.io) | Model Context Protocol — standardized agent-to-tool connections (Anthropic) |
+| [AgentID](https://github.com/nownosw/getAgentid) | Trust-leveled agent identity with behavioral security and DID integration |
+
 ## Community
 
 *   [Google A2A GitHub](https://github.com/a2aproject/A2A)
