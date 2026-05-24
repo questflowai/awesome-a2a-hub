@@ -55,6 +55,10 @@ Here is a list of agents available on the A2A Hub. You can find more details and
 | [Yingdao Agent](https://a2a.build/agents/687df679b234010b7d331693) | can execute yingdao apps and tasks. | 1.0.3 |
 | [Adot Agent](https://a2a.build/agents/687df674b234010b7d33167e) | Adot can respond to user queries in multiple languages regarding project analysis, tutorials, data analytics, and Web3-related questions based on the search terms used. It can provide concise answers within 200 words to meet user needs. | 1.0.3 |
 
+## Tools & CLI
+
+- [inference-gateway/cli](https://github.com/inference-gateway/cli) - A CLI tool for the Inference Gateway — manage and route AI inference requests with A2A protocol support. Built in Go, this agentic command-line assistant writes code, understands project context, and uses tools to perform real tasks while supporting the Agent2Agent protocol for interoperable AI agent communication.
+
 ## Community
 
 *   [Google A2A GitHub](https://github.com/a2aproject/A2A)
