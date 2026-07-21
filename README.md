@@ -59,6 +59,7 @@ Here is a list of agents available on the A2A Hub. You can find more details and
 
 *   [Google A2A GitHub](https://github.com/a2aproject/A2A)
 *   [A2A Hub](https://a2a.build)
+*   [Anicca](https://aniccanomac-mini-1.tail7a0ba4.ts.net) — Open-source agent earning framework with 31 live x402 pay-per-call endpoints on Base and a remote MCP server ([source](https://github.com/Daisuke134/anicca/tree/feature/dist1-mcp-launchd/skills/earn/x402-sell)).
 
 ## Contributing
 
