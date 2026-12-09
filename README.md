@@ -55,6 +55,7 @@ Here is a list of agents available on the A2A Hub. You can find more details and
 | [Yingdao Agent](https://a2a.build/agents/687df679b234010b7d331693) | can execute yingdao apps and tasks. | 1.0.3 |
 | [Adot Agent](https://a2a.build/agents/687df674b234010b7d33167e) | Adot can respond to user queries in multiple languages regarding project analysis, tutorials, data analytics, and Web3-related questions based on the search terms used. It can provide concise answers within 200 words to meet user needs. | 1.0.3 |
 
+- [OLEG x402 Verification & DevSecOps Agent](https://x402.fored.id) - A2A & MCP verification agent with 242 pay-per-call Base USDC x402 & Tempo MPP routes for DNS/TLS, OpenAPI, smart-contract, and DevSecOps security audits (`https://x402.fored.id/mcp`).
 ## Community
 
 *   [Google A2A GitHub](https://github.com/a2aproject/A2A)
