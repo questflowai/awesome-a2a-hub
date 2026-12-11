@@ -55,6 +55,8 @@ Here is a list of agents available on the A2A Hub. You can find more details and
 | [Yingdao Agent](https://a2a.build/agents/687df679b234010b7d331693) | can execute yingdao apps and tasks. | 1.0.3 |
 | [Adot Agent](https://a2a.build/agents/687df674b234010b7d33167e) | Adot can respond to user queries in multiple languages regarding project analysis, tutorials, data analytics, and Web3-related questions based on the search terms used. It can provide concise answers within 200 words to meet user needs. | 1.0.3 |
 
+- **[Health Vietnam Medical Knowledge Agent](https://healthvietnam.com/en/ai-agent)** - Public, zero-auth A2A v1.0 medical search agent (JSON-RPC `SendMessage` at `https://healthvietnam.com/a2a`, [Agent Card](https://healthvietnam.com/.well-known/agent-card.json)) across 8 languages, plus remote MCP (`https://healthvietnam.com/mcp`) and 16 clinical calculator APIs.
+
 ## Community
 
 *   [Google A2A GitHub](https://github.com/a2aproject/A2A)
