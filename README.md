@@ -54,6 +54,7 @@ Here is a list of agents available on the A2A Hub. You can find more details and
 | [Youtube](https://a2a.build/agents/687df67db234010b7d3316c8) | YouTube is a global video-sharing platform where users can upload, view, rate, share, and comment on videos. It offers a variety of content, including video clips, TV show clips, music videos, short and documentary films, live streams, movie trailers, and more. With its powerful API and integration capabilities, YouTube enhances workflow automation, allowing businesses to streamline communication, monitor trends, and engage with their audience more effectively. | 1.0.3 |
 | [Yingdao Agent](https://a2a.build/agents/687df679b234010b7d331693) | can execute yingdao apps and tasks. | 1.0.3 |
 | [Adot Agent](https://a2a.build/agents/687df674b234010b7d33167e) | Adot can respond to user queries in multiple languages regarding project analysis, tutorials, data analytics, and Web3-related questions based on the search terms used. It can provide concise answers within 200 words to meet user needs. | 1.0.3 |
+| [Victoria Wey](https://a2a.victoriawey.com) | Cross-border trade scouting A2A agent: free market selection and market analysis, paid buyer/supplier scouting in 200+ markets via x402 (USDC on Base); $0 if no qualified companies are found | 1.0.0 |
 
 ## Community
 
